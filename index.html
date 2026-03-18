@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title> Job Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🚀 Job Portal</h1>
+</header>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="Search job...">
+
+  <select id="role">
+    <option value="developer">Developer</option>
+    <option value="data analyst">Data Analyst</option>
+    <option value="software engineer">Software Engineer</option>
+    <option value="hr">HR</option>
+    <option value="marketing">Marketing</option>
+  </select>
+
+  <input type="text" id="location" placeholder="Location">
+
+  <button onclick="searchJobs()">Search</button>
+</div>
+
+<div class="main">
+  <div id="jobs"></div>
+
+  <aside>
+    <h2>✅ Applied Jobs</h2>
+    <div id="applied"></div>
+
+    <h2>⭐ Saved Jobs</h2>
+    <div id="saved"></div>
+  </aside>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
